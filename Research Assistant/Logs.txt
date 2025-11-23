@@ -1,0 +1,59 @@
+Logfire project URL: [https://logfire-us.pydantic.dev/raja-logfire/my-sample-project](https://logfire-us.pydantic.dev/raja-logfire/my-sample-project)
+Chat with the assistant (type exit to quit)
+============================================================
+>>> What is AI ?
+20:35:26.699 session_trace
+20:35:26.705   Prompt received
+20:35:26.709   agent run
+20:35:26.740     chat gemini-2.5-flash
+20:35:28.267     running 1 tool
+20:35:28.267       running tool: fetch_information
+20:35:28.269         info_fetcher
+20:35:28.270           Beginning fetch
+20:35:28.500           Fetch completed
+20:35:28.501     chat gemini-2.5-flash
+20:35:30.813   Response generated
+Assistant: Artificial intelligence (AI) is the capability of machines to perform tasks requiring human intelligence...
+
+>>> What is Data Science?
+20:35:40.147 session_trace
+20:35:40.153   Prompt received
+20:35:40.155   agent run
+20:35:40.157     chat gemini-2.5-flash
+20:35:41.540     running 1 tool
+20:35:41.540       running tool: fetch_information
+20:35:41.541         info_fetcher
+20:35:41.541           Beginning fetch
+20:35:41.767           Fetch completed
+20:35:41.769     chat gemini-2.5-flash
+20:35:44.020   Response generated
+Assistant: Data science is a multidisciplinary field focused on extracting insights and knowledge from data...
+
+>>> What is Machine Learning?
+20:36:03.569 session_trace
+20:36:03.574   Prompt received
+20:36:03.577   agent run
+20:36:03.581     chat gemini-2.5-flash
+20:36:05.423     running 1 tool
+20:36:05.423       running tool: fetch_information
+20:36:05.423         info_fetcher
+20:36:05.424           Beginning fetch
+20:36:05.680           Fetch completed
+20:36:05.682     chat gemini-2.5-flash
+20:36:08.297   Response generated
+Assistant: Machine learning (ML) is a branch of AI that creates algorithms which learn from data and improve over time...
+
+>>> What is NLP?
+20:36:38.635 session_trace
+20:36:38.639   Prompt received
+20:36:38.642   agent run
+20:36:38.645     chat gemini-2.5-flash
+20:36:39.958     running 1 tool
+20:36:39.958       running tool: fetch_information
+20:36:39.958         info_fetcher
+20:36:39.959           Beginning fetch
+20:36:40.185           Fetch completed
+20:36:40.186     chat gemini-2.5-flash
+20:36:42.231   Response generated
+Assistant: Natural Language Processing (NLP) enables computers to interpret and generate human language...
+
